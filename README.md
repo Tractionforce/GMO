@@ -1,1 +1,2 @@
-# GMO
+# OGM-
+declaration OGM 
